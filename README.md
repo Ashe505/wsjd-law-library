@@ -64,15 +64,6 @@ corpus/
 - 少量标准原件本身存在排印错误（已用"原件如此"注释标出），不要当作本库转录错误
 - 个别文件附件/附录为图（色谱图、示意图），已保留图题与图注文字，图形内容未转写
 
-## 相关项目
-
-- [whthomas/china-laws](https://github.com/whthomas/china-laws) — 每日从国家法律法规数据库同步的 3.2 万+ 部法律法规（Markdown + YAML frontmatter，带时效性状态），查通用法规去这里
-- [lttxzmj/chinese-law-corpus](https://github.com/lttxzmj/chinese-law-corpus) — 1513 部法律 / 司法解释 / 行政法规的逐条结构化 JSON（已迁移到 Gitee）
-- [dengcao/Chinese-Laws](https://github.com/dengcao/Chinese-Laws) — 面向 RAG 的逐条法律文本数据集
-- [PKU-YuanGroup/ChatLaw](https://github.com/PKU-YuanGroup/ChatLaw)、[pengxiao-song/LaWGPT](https://github.com/pengxiao-song/LaWGPT) — 中文法律大模型
-
-本库专注卫生监督这一垂直领域（卫生标准 GB / GBZ / WS、地方裁量基准、执法文书规范等），与上面的通用法规库互补。
-
 ## 版权与使用
 
 - 法规、标准文本的著作权归原发布机关所有；本仓库仅作公开文本的汇编与检索整理
